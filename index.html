@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Generador de mensajes de WhatsApp para negocios con cita</title>
+<meta name="description" content="Genera gratis mensajes de bienvenida, fuera de horario, confirmación, recordatorio y cancelación para tu negocio con cita. Sin registro y sin guardar datos.">
+<link rel="canonical" href="https://albertolopezmonzon.github.io/generador-mensajes-whatsapp/">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header>
+<p class="etiqueta">Herramienta gratuita</p>
+<h1>Generador de mensajes de WhatsApp para negocios con cita</h1>
+<p class="intro">Escribe los datos básicos de tu negocio y copia mensajes claros para pedir, confirmar, recordar y cancelar citas. Todo se genera en tu navegador: no se envía ni se guarda nada.</p>
+<div class="ctas">
+<a class="boton" href="https://albertolopezmonzon.github.io/reservas-whatsapp/guia.html">Mini-guía gratuita</a>
+<a class="boton" href="https://albertolopezmonzon.github.io/calculadora-citas-perdidas/">Calculadora de citas perdidas</a>
+<a class="boton" href="https://albertolopezmonzon.github.io/reservas-whatsapp/kit.html">Kit de plantillas</a>
+</div>
+</header>
+<main>
+<p class="aviso"><strong>Uso responsable:</strong> pide solo datos mínimos (nombre, servicio, día y hora), nada de datos de salud por chat. Para recordatorios y mensajes fuera de la ventana de 24 h usa consentimiento previo (opt-in) y plantillas aprobadas por Meta con la plataforma oficial o un proveedor aprobado.</p>
+<div class="rejilla">
+<section class="tarjeta" aria-labelledby="titulo-formulario">
+<h2 id="titulo-formulario">Datos del negocio</h2>
+<form id="formulario">
+<label>Tipo de negocio
+<select id="sector" name="sector">
+<option value="estetica">Estética</option>
+<option value="fisioterapia">Fisioterapia</option>
+<option value="peluqueria">Peluquería</option>
+<option value="clinica">Clínica</option>
+<option value="otro">Otro negocio con cita</option>
+</select></label>
+<label>Nombre del negocio
+<input id="nombre" name="nombre" type="text" placeholder="Estudio Alba" autocomplete="organization">
+<small>Puedes usar un nombre ficticio para probar.</small></label>
+<label>Horario
+<input id="horario" name="horario" type="text" placeholder="Lunes a viernes, 10:00-19:00"></label>
+<label>Teléfono de contacto (opcional)
+<input id="telefono" name="telefono" type="tel" placeholder="600 000 000" autocomplete="tel">
+<small>Solo aparece en los mensajes si lo escribes.</small></label>
+<label>Tono
+<select id="tono" name="tono">
+<option value="cercano">Cercano</option>
+<option value="formal">Formal</option>
+</select></label>
+<button class="primario" type="submit">Generar mensajes</button>
+<p id="estado" role="status" aria-live="polite"></p>
+</form>
+</section>
+<section aria-labelledby="titulo-resultados">
+<h2 id="titulo-resultados">Mensajes listos para copiar</h2>
+<div id="resultados"></div>
+</section>
+</div>
+<section class="tarjeta">
+<h2>¿Quieres el sistema completo?</h2>
+<p>La <a href="https://albertolopezmonzon.github.io/reservas-whatsapp/guia.html">mini-guía gratuita</a> resume el checklist básico. El <a href="https://albertolopezmonzon.github.io/reservas-whatsapp/kit.html">Kit Reservas WhatsApp</a> reúne mensajes por sector, flujo completo y checklists de implantación y RGPD. Es un kit de plantillas: no garantiza más citas ni menos ausencias.</p>
+</section>
+</main>
+<footer>Herramienta educativa con ejemplos ficticios. No está conectada a WhatsApp ni envía mensajes reales.</footer>
+<script type="module" src="assets/app.js"></script>
+</body>
+</html>

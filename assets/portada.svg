@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Generador de mensajes de WhatsApp para negocios con cita</title>
+<desc id="descripcion">Portada ficticia con burbujas de chat y una cita confirmada.</desc>
+<rect width="1280" height="640" fill="#eaf7ef"/>
+<circle cx="1090" cy="90" r="190" fill="#cdeeda"/>
+<circle cx="120" cy="570" r="160" fill="#d8f0e0"/>
+<text x="90" y="150" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#0b6b37">HERRAMIENTA GRATUITA</text>
+<text x="90" y="235" font-family="Arial, sans-serif" font-size="72" font-weight="800" fill="#17211b">Mensajes de WhatsApp</text>
+<text x="90" y="320" font-family="Arial, sans-serif" font-size="72" font-weight="800" fill="#17211b">para negocios con cita</text>
+<text x="90" y="395" font-family="Arial, sans-serif" font-size="34" fill="#43534a">Bienvenida · Confirmación · Recordatorio · Cancelación</text>
+<g font-family="Arial, sans-serif" font-size="30">
+<rect x="90" y="450" width="560" height="82" rx="28" fill="#ffffff"/>
+<text x="130" y="502" fill="#17211b">Tu cita queda confirmada ✓</text>
+<rect x="650" y="450" width="440" height="82" rx="28" fill="#128c4a"/>
+<text x="700" y="502" fill="#ffffff">Responde SÍ o CAMBIAR</text>
+</g>
+</svg>
